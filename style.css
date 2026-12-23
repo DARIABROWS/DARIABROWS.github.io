@@ -134,6 +134,29 @@
 
 }
 
+.main__text h1 .main__h1-kicker {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 14px);
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #92867E;
+    background-color: transparent;
+}
+
+.main__text h1 .main__h1-title {
+    display: block;
+    font-family: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+
 .main__text p {
     background-color: transparent;
 
@@ -196,7 +219,9 @@
 
 }
 
-h1 {
+h1,
+.section-title,
+.aboutme-number {
     font-size: 60px;
     font-family: "Mak", sans-serif;
     font-weight: 450;
@@ -330,11 +355,11 @@ h1 {
     font-size: 30px;
 }
 
-.place-text h1 {
+.place-text .section-title {
     color: #FFFFFF;
 }
 
-.place-text h2 {
+.place-text .place-script {
     color: #B8A79A;
     font-family: 'Caravan', sans-serif;
     font-size: 90px;
@@ -417,6 +442,8 @@ h1 {
 .aboutme-text p {
     margin-bottom: 40px;
     max-width: 646px;
+    font-size: 18px;
+    line-height: 1.6;
 
 }
 
@@ -490,8 +517,10 @@ h5 {
 
 }
 
-.footer-phone h1 {
+.footer-title {
     font-size: 25px;
+    font-family: "Mak", sans-serif;
+    font-weight: 450;
 }
 
 .footer-phone-zaglav {
@@ -568,7 +597,7 @@ footer * {
     background-color: transparent;
 }
 
-.price-text h2 {
+.price-text .price-script {
     color: #92867E;
     font-family: 'Caravan', sans-serif;
     font-size: 90px;
@@ -578,7 +607,7 @@ footer * {
     padding-left: 20px;
 }
 
-.price-text h1 {
+.price-text .section-title {
     color: #494239;
     margin-top: 15px;
 }
@@ -716,7 +745,10 @@ footer * {
 .price-cost {
     font-weight: 600;
     margin-bottom: 15px;
+    margin-top: 15px;
     font-size: 30px;
+    font-family: 'Mak', sans-serif;
+    color: #494239;
 }
 
 /* Управление переключением */
@@ -826,6 +858,12 @@ html {
 
     }
 
+    .main__text h1 .main__h1-kicker {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        bottom: calc(100% + 8px);
+    }
+
     .main__text p {
         font-size: 55px !important;
         margin-bottom: 35px;
@@ -931,7 +969,7 @@ html {
         min-width: 10%;
     }
 
-    .portfolio-lable h1 {
+    .portfolio-lable .section-title {
         font-size: 24px !important;
         text-align: center;
         flex-shrink: 0;
@@ -949,7 +987,7 @@ html {
 
 
 
-    .aboutme-header h1 {
+    .aboutme-header .section-title {
         font-size: 40px !important;
         text-align: center;
         flex-shrink: 0;
@@ -1004,14 +1042,14 @@ html {
         padding: 60px 0;
     }
 
-    .place-text h2 {
+    .place-text .place-script {
         font-size: 40px !important;
         margin-top: -30px;
         margin-bottom: 20px;
 
     }
 
-    .place-text h1 {
+    .place-text .section-title {
         font-size: 30px !important;
     }
 
@@ -1062,23 +1100,24 @@ html {
     }
 
 
-    .aboutme-header h1 {
+    .aboutme-header .section-title {
         font-size: 24px !important;
 
 
     }
 
-    .aboutme-block h1 {
+    .aboutme-block .aboutme-number {
         font-size: 24px !important;
         margin-bottom: 30px;
     }
 
-    .aboutme-block1 h1 {
+    .aboutme-block1 .aboutme-number {
         margin-right: -10px;
     }
 
     .aboutme-text p {
-        font-size: 12px !important;
+        font-size: 15px !important;
+        line-height: 1.6;
         margin-bottom: 30px;
 
     }
@@ -1097,14 +1136,14 @@ html {
         padding: 40px 0;
     }
 
-    .price-text h2 {
+    .price-text .price-script {
         font-size: 40px !important;
         margin-top: -30px;
         margin-bottom: 20px;
 
     }
 
-    .price-text h1 {
+    .price-text .section-title {
         font-size: 28px !important;
 
 
@@ -1432,7 +1471,7 @@ html {
     }
 
     
-    .footer-phone h1 {
+    .footer-title {
         font-size: 15px;
     }
     .footer-phone p {
